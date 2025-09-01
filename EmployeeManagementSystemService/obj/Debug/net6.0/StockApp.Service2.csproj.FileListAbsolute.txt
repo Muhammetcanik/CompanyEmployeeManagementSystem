@@ -1,0 +1,12 @@
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\bin\Debug\net6.0\StockApp.Service2.deps.json
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\bin\Debug\net6.0\StockApp.Service2.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\bin\Debug\net6.0\StockApp.Service2.pdb
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.AssemblyInfoInputs.cache
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.AssemblyInfo.cs
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.csproj.CoreCompileInputs.cache
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.sourcelink.json
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\refint\StockApp.Service2.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\StockApp.Service2.pdb
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Service2\obj\Debug\net6.0\ref\StockApp.Service2.dll

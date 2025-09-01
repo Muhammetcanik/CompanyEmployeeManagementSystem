@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StockApp.Core2\ManagementSystemApp.Core2.csproj" />
+    <ProjectReference Include="..\StockApp.Repo2\ManagementSystemApp.Repo2.csproj" />
+  </ItemGroup>
+
+</Project>
